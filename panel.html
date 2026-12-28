@@ -206,26 +206,80 @@
         <!-- 제작 사례 + CTA 통합 -->
         <section class="panel-cases-section">
             <div class="container">
-                <div class="section-title animate-center">
-                    <p class="section-label">SEBO SYSTEM</p>
+                <div class="case-head">
+                    <p class="case-label">PROJECTS</p>
                     <h2>제작 사례</h2>
+                    <p>세보시스템이 직접 설계하고 제작한 제어 패널입니다.</p>
                 </div>
-                <div class="portfolio-gallery">
-                    <div class="portfolio-item">
-                        <img src="images/consulting-1-web.jpg" alt="패널 사례 1">
-                        <p>자동차 생산 라인 제어 패널</p>
+                <article class="case-row">
+                    <div class="case-photos">
+                        <button type="button" class="case-main" data-zoom="images/case-panel-1.jpg" aria-label="5축 서보 · PLC 제어 패널 사진 크게 보기">
+                            <img src="images/case-panel-1.jpg" alt="서보 드라이브와 PLC, 단자대가 배치된 제어 패널" width="1080" height="1260" loading="lazy">
+                        </button>
+                        <button type="button" class="case-detail" data-zoom="images/case-detail-1.jpg" aria-label="5축 서보 · PLC 제어 패널 부품 사진 크게 보기">
+                            <img src="images/case-detail-1.jpg" alt="나란히 배치된 서보 드라이브 확대 사진" width="640" height="480" loading="lazy">
+                        </button>
                     </div>
-                    <div class="portfolio-item">
-                        <img src="images/consulting-1-web.jpg" alt="패널 사례 2">
-                        <p>제조 설비 통합 제어 패널</p>
+                    <div class="case-info">
+                        <span class="case-num">01</span>
+                        <h3>5축 서보 · PLC 제어 패널</h3>
+                        <p>5대의 서보 드라이브와 PLC, 안전 PLC를 한 판넬에 정리했습니다.</p>
+                        <dl>
+                            <div><dt>제어기</dt><dd>OMRON NJ 시리즈 PLC</dd></div>
+                            <div><dt>구동</dt><dd>서보 드라이브 5축</dd></div>
+                            <div><dt>안전</dt><dd>안전 PLC 적용</dd></div>
+                            <div><dt>보호</dt><dd>차단기 투명 보호 커버</dd></div>
+                        </dl>
                     </div>
-                </div>
+                </article>
+                <article class="case-row">
+                    <div class="case-photos">
+                        <button type="button" class="case-main" data-zoom="images/case-panel-2.jpg" aria-label="로봇 · 서보 제어 패널 사진 크게 보기">
+                            <img src="images/case-panel-2.jpg" alt="차단기와 PLC, 안전 릴레이, 서보 드라이브가 배치된 제어 패널" width="1080" height="1260" loading="lazy">
+                        </button>
+                        <button type="button" class="case-detail" data-zoom="images/case-detail-2.jpg" aria-label="로봇 · 서보 제어 패널 부품 사진 크게 보기">
+                            <img src="images/case-detail-2.jpg" alt="MITSUBISHI PLC 확대 사진" width="640" height="480" loading="lazy">
+                        </button>
+                    </div>
+                    <div class="case-info">
+                        <span class="case-num">02</span>
+                        <h3>로봇 · 서보 제어 패널</h3>
+                        <p>로봇 전원과 서보, 원격 I/O를 층별로 나눠 점검하기 쉽게 배치했습니다.</p>
+                        <dl>
+                            <div><dt>제어기</dt><dd>MITSUBISHI Q 시리즈 PLC</dd></div>
+                            <div><dt>구동</dt><dd>서보 드라이브 2축</dd></div>
+                            <div><dt>통신</dt><dd>CC-Link 원격 I/O</dd></div>
+                            <div><dt>안전</dt><dd>안전 릴레이 유닛</dd></div>
+                        </dl>
+                    </div>
+                </article>
                 <div class="panel-cases-cta animate-up">
                     <p class="cta-quote">"현장을 이해하는 기술, <span class="font-diff">SEBO SYSTEM</span>에서 완성됩니다."</p>
                     <a href="contact.html" class="btn ghost strong">상담 문의</a>
                 </div>
             </div>
         </section>
+    <!-- 사진 크게 보기 -->
+    <dialog id="caseZoom" class="case-zoom" aria-label="사진 크게 보기">
+        <img src="images/case-panel-1.jpg" alt="">
+        <button type="button" aria-label="닫기">✕</button>
+    </dialog>
+    <script>
+        (function () {
+            const dialog = document.getElementById("caseZoom");
+            const photo = dialog.querySelector("img");
+            document.querySelectorAll("[data-zoom]").forEach(button => {
+                button.addEventListener("click", () => {
+                    photo.src = button.dataset.zoom;
+                    photo.alt = button.querySelector("img").alt;
+                    dialog.showModal();
+                });
+            });
+            dialog.addEventListener("click", event => {
+                if (event.target !== photo) dialog.close();
+            });
+        })();
+    </script>
     <!-- 맨 위로 버튼 -->
     <button id="backToTop" aria-label="상단으로 이동">↑</button>
     <!-- 푸터 -->
