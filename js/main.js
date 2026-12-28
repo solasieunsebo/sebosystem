@@ -88,17 +88,23 @@ document.addEventListener("DOMContentLoaded", () => {
     backToTopBtn.addEventListener("click", () => {
       document.documentElement.scrollTop = 0;
       document.body.scrollTop = 0;
+      toggleBackToTop();
       });
 
-    window.addEventListener("scroll", () => {
-      if (window.scrollY > 400) {
+    const toggleBackToTop = () => {
+      // 이 사이트는 창이 아니라 body 가 스크롤된다
+      const y = Math.max(window.scrollY, document.body.scrollTop);
+      if (y > 400) {
         backToTopBtn.style.opacity = "1";
         backToTopBtn.style.pointerEvents = "auto";
       } else {
         backToTopBtn.style.opacity = "0";
         backToTopBtn.style.pointerEvents = "none";
       }
-    });
+    };
+
+    toggleBackToTop(); // 처음 열었을 때는 숨김
+    document.addEventListener("scroll", toggleBackToTop, true);
   }
   
 });

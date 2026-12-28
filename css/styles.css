@@ -532,7 +532,7 @@ a {
   transition: opacity 0.3s ease;
 }
 
-@media (min-width: 769px) {
+@media (min-width: 1181px) {
   .topbar.active~.hero .hero-inner,
   .topbar:hover~.hero .hero-inner {
     opacity: 0;
@@ -609,6 +609,38 @@ a {
   font-style: normal;
   opacity: 0.5;
   margin: 0 4px;
+}
+
+/* 태블릿 폭에서 띠 문구가 잘리지 않게 줄임 */
+@media (max-width: 1100px) {
+  .hero-bar {
+    gap: 16px;
+    padding: 0 24px;
+  }
+
+  .hero-bar-item {
+    gap: 8px;
+  }
+
+  .hero-bar-icon {
+    width: 24px;
+    height: 24px;
+  }
+
+  .hero-bar-text {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 860px) {
+  .hero-bar {
+    gap: 10px;
+    padding: 0 16px;
+  }
+
+  .hero-bar-text {
+    font-size: 13px;
+  }
 }
 
 .hero-multiply-bar {
@@ -4426,8 +4458,8 @@ body.is-open .close-btn {
 
 }
 
-/* PC에서는 모바일 메뉴 숨김 */
-@media (min-width: 769px) {
+/* PC에서는 모바일 메뉴 숨김 (PC 메뉴는 폭 1180px 이하에서 잘림) */
+@media (min-width: 1181px) {
 
   .mobile-nav,
   .hamburger,
@@ -4441,8 +4473,8 @@ body.is-open .close-btn {
 
 }
 
-/* 모바일에서는 PC 메뉴 숨김 */
-@media (max-width: 768px) {
+/* 태블릿 · 모바일에서는 PC 메뉴 대신 햄버거 메뉴 사용 */
+@media (max-width: 1180px) {
 
   .nav,
   .mega-dropdown {
@@ -4463,20 +4495,26 @@ body.is-open .close-btn {
   }
 
   .wrapper {
-    padding-top: 100px;
+    padding-top: 90px;
     /* topbar 높이만큼 여백 줘야 콘텐츠 안 가림 */
   }
 
   .hamburger {
     display: block;
-    position: absolute;
-    top: 20px;
-    right: 20px;
+    top: 45px;
+    right: 24px;
+    transform: translateY(-50%);
     font-size: 30px;
-    background: none;
-    border: 0;
-    cursor: pointer;
+    line-height: 1;
   }
+
+  .mobile-nav {
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+}
+
+@media (max-width: 768px) {
 
   .hero-bar img {
     width: 100% !important;
@@ -4572,10 +4610,6 @@ body.is-open .close-btn {
   /* 하단 장식 바도 숨기기 */
   .hero-multiply-bar {
     display: none;
-  }
-
-  .hamburger {
-    margin-top: -15px;
   }
 
   .timeline-glow {
