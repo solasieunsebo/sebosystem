@@ -843,79 +843,54 @@ a {
 
 
 
+/* 서브 메뉴: 반투명 유리 캡슐 + 흰색 알약 */
 .sub-hero-menu {
   display: flex;
   justify-content: center;
-  background: rgba(0, 0, 0, 0.45);
-  backdrop-filter: blur(8px);
   position: absolute;
-  bottom: 0;
+  bottom: 26px;
   left: 0;
   width: 100%;
+  padding: 0 12px;
+  box-sizing: border-box;
   z-index: 2;
 }
 
 .sub-hero-menu ul {
-  flex-wrap: wrap;
-  list-style: none;
-  margin: 0;
-  padding: 0;
   display: flex;
-  /* 가로 배치 */
-  justify-content: center;
-  /* 가운데 정렬 */
-
-}
-
-.sub-hero-menu li {
-  flex: unset;
-  /* 버튼 너비 균등 분배 */
-  text-align: center;
-}
-
-.sub-hero-menu li:nth-child(1) {
-  width: 200px;
-}
-
-.sub-hero-menu li:nth-child(2) {
-  width: 200px;
-}
-
-.sub-hero-menu li:nth-child(3) {
-  width: 300px;
-}
-
-.sub-hero-menu li:nth-child(4) {
-  width: 200px;
-}
-
-.sub-hero-menu li:nth-child(5) {
-  width: 200px;
+  gap: 4px;
+  max-width: 100%;
+  margin: 0;
+  padding: 6px;
+  box-sizing: border-box;
+  list-style: none;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: 999px;
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
 }
 
 .sub-hero-menu a {
   display: block;
-  padding: 10.35px 0;
+  padding: 11px 26px;
+  border-radius: 999px;
   font-family: 'Pretendard';
   font-weight: 400;
   font-size: 18px;
-  color: #f6f8fb;
+  color: #fff;
   text-decoration: none;
   white-space: nowrap;
-  transition: background 0.3s, color 0.3s;
+  transition: background 0.25s, color 0.25s;
 }
 
-/* hover 효과 */
 .sub-hero-menu a:hover {
-  background: #f9f9f9;
-  color: var(--primary-orange);
+  background: rgba(255, 255, 255, 0.18);
 }
 
-/* 활성화 버튼 */
 .sub-hero-menu a.active {
-  background: #f9f9f9;
+  background: #fff;
   color: var(--primary-orange);
-  font-family: 'Pretendard';
   font-weight: 700;
 }
 
@@ -4866,36 +4841,23 @@ body.is-open .close-btn {
   }
 
   .sub-hero-menu ul {
-    flex-wrap: nowrap;
-    /* 줄바꿈 ❌ */
     overflow-x: auto;
-    /* 가로 스크롤 허용 */
+    /* 좁은 화면에서는 옆으로 밀어서 보기 */
     -webkit-overflow-scrolling: touch;
-    /* iOS 부드러운 스크롤 */
-    display: flex;
-    justify-content: flex-start;
-    /* 왼쪽 정렬 (center도 가능) */
     scrollbar-width: none;
-    /* Firefox 스크롤 감추기 */
   }
 
   .sub-hero-menu ul::-webkit-scrollbar {
     display: none;
-    /* Chrome/Safari 스크롤 감추기 */
   }
 
   .sub-hero-menu li {
     flex: 0 0 auto;
-    /* 줄바꿈 방지 */
-    width: auto !important;
   }
 
   .sub-hero-menu a {
-    display: block;
-    padding: 12px 18px;
-    white-space: nowrap;
-    /* 줄바꿈 방지 */
-    font-size: 16px;
+    padding: 10px 16px;
+    font-size: 15px;
   }
 
   .timeline-horizontal {

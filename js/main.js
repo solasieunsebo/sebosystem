@@ -22,6 +22,15 @@ document.addEventListener("DOMContentLoaded", () => {
     emailSpan.innerHTML = `<a href="mailto:${user}@${domain}">${user}@${domain}</a>`;
   }
 
+  /* 📍 서브 메뉴가 화면보다 길면 현재 페이지 메뉴가 보이도록 이동 */
+  const activeTab = document.querySelector(".sub-hero-menu a.active");
+  if (activeTab) {
+    const list = activeTab.closest("ul");
+    const tab = activeTab.getBoundingClientRect();
+    const box = list.getBoundingClientRect();
+    list.scrollLeft += tab.left + tab.width / 2 - (box.left + box.width / 2);
+  }
+
   /* 📅 저작권 연도 자동 갱신 (HTML에 적힌 연도보다 이전으로는 바뀌지 않음) */
   document.querySelectorAll(".footer p").forEach((p) => {
     const match = p.textContent.match(/©\s*(\d{4})/);
