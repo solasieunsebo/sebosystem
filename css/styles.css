@@ -381,9 +381,10 @@ a {
   /* 메뉴줄 바로 밑 */
   left: 0;
   width: 100%;
-  background: linear-gradient(180deg, #ffffff 0%, #fafbfc 100%);
-  border-top: 1px solid #f0f0f0;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  background: rgba(10, 16, 24, 0.45);
+  /* 뒤 배경이 비치는 반투명 */
+  border-top: none;
+  box-shadow: none;
   padding: 32px 0;
   opacity: 0;
   pointer-events: none;
@@ -439,7 +440,8 @@ a {
   font-family: 'Pretendard';
   font-weight: 400;
   font-size: 15px;
-  color: #666;
+  color: #fff;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.6);
   padding: 12px 18px;
   border-radius: 6px;
   transition: all 0.25s ease;
@@ -463,8 +465,8 @@ a {
 }
 
 .dropdown-column a:hover {
-  color: var(--primary-orange);
-  background: rgba(252, 78, 0, 0.08);
+  color: #fff;
+  background: rgba(252, 78, 0, 0.75);
   transform: translateX(8px);
   font-weight: 500;
 }
@@ -518,6 +520,18 @@ a {
   color: #fff;
   width: 100%;
   z-index: 10;
+}
+
+/* PC 메뉴가 열린 동안 메인 문구를 숨겨 메뉴 글씨와 겹치지 않게 함 */
+.hero-inner {
+  transition: opacity 0.3s ease;
+}
+
+@media (min-width: 769px) {
+  .topbar.active~.hero .hero-inner,
+  .topbar:hover~.hero .hero-inner {
+    opacity: 0;
+  }
 }
 
 .hero h1 {
