@@ -98,15 +98,20 @@
         </ul>
       </div>
     </section>
-    <section class="mini-faq">
-      <h3>자주 묻는 질문</h3>
-      <ul>
-        <li><strong>견적 회신은 얼마나 걸리나요?</strong> 보통 1~2 영업일 이내 회신드립니다.</li>
-        <li><strong>방문 상담도 가능한가요?</strong> 네, 필요 시 미팅 가능합니다.</li>
-        <li><strong>PLC만 개발해도 의뢰 가능한가요?</strong> 네, 하드웨어 없이도 로직 설계만 의뢰 가능합니다.</li>
-        <li><strong>현장 출장도 해주시나요?</strong> 수도권 방문 가능합니다.</li>
-        <li><strong>납기일 조정 가능한가요?</strong> 일정 협의 후 조정 가능합니다. 긴급 대응도 일부 가능합니다.</li>
-      </ul>
+    <section class="contact-intro">
+      <p class="contact-label">CONTACT</p>
+      <h1>견적 문의</h1>
+      <p class="contact-sub">보통 1~2 영업일 이내에 회신드립니다. 급하시면 바로 연락 주세요.</p>
+      <div class="contact-ways">
+        <a href="tel:010-8807-8983">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+          <span><small>전화로 바로 상담</small><b>010-8807-8983</b></span>
+        </a>
+        <a href="mailto:yc.ko@sebosystem.kr">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg>
+          <span><small>도면 · 자료는 이메일로</small><b>yc.ko@sebosystem.kr</b></span>
+        </a>
+      </div>
     </section>
 
     <form action="https://formspree.io/f/mkgqgkqb" method="POST" class="quote-form">
@@ -160,7 +165,26 @@
       </div>
 
       <button type="submit">문의 보내기</button>
+
+      <!-- 전송에 실패했을 때만 보이는 안내 -->
+      <div class="form-error" role="alert" hidden>
+        <strong>문의가 전송되지 않았습니다</strong>
+        <p>작성하신 내용은 그대로 남아 있습니다. 잠시 후 다시 보내시거나 아래로 바로 연락 주세요.</p>
+        <a href="tel:010-8807-8983">전화 010-8807-8983</a>
+        <a href="mailto:yc.ko@sebosystem.kr">이메일 보내기</a>
+      </div>
     </form>
+
+    <section class="mini-faq">
+      <h3>자주 묻는 질문</h3>
+      <ul>
+        <li><strong>견적 회신은 얼마나 걸리나요?</strong> 보통 1~2 영업일 이내 회신드립니다.</li>
+        <li><strong>방문 상담도 가능한가요?</strong> 네, 필요 시 미팅 가능합니다.</li>
+        <li><strong>PLC만 개발해도 의뢰 가능한가요?</strong> 네, 하드웨어 없이도 로직 설계만 의뢰 가능합니다.</li>
+        <li><strong>현장 출장도 해주시나요?</strong> 수도권 방문 가능합니다.</li>
+        <li><strong>납기일 조정 가능한가요?</strong> 일정 협의 후 조정 가능합니다. 긴급 대응도 일부 가능합니다.</li>
+      </ul>
+    </section>
 
 
 
