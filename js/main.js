@@ -22,6 +22,14 @@ document.addEventListener("DOMContentLoaded", () => {
     emailSpan.innerHTML = `<a href="mailto:${user}@${domain}">${user}@${domain}</a>`;
   }
 
+  /* 📅 저작권 연도 자동 갱신 (HTML에 적힌 연도보다 이전으로는 바뀌지 않음) */
+  document.querySelectorAll(".footer p").forEach((p) => {
+    const match = p.textContent.match(/©\s*(\d{4})/);
+    if (!match) return;
+    const year = Math.max(Number(match[1]), new Date().getFullYear());
+    p.textContent = p.textContent.replace(match[1], year);
+  });
+
   /* 📱 모바일 메뉴 */
   if (hamburger && mobileNav && overlay) {
     hamburger.addEventListener("click", () => {
