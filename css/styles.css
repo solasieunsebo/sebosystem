@@ -5588,3 +5588,16 @@ h1.htimeline-title { margin-top: .83em; }
     padding: 0 !important;
   }
 }
+
+/* PLC: 지원 브랜드 영역의 파란 바탕을 연한 회색으로, 로고는 원래 색으로 */
+.plc-brands {
+  background: #f1f3f5;
+}
+
+.plc-brands::before {
+  display: none;
+}
+
+.brand-logos img {
+  filter: none;
+}
