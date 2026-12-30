@@ -5400,7 +5400,7 @@ body.is-open .close-btn {
 .contact-intro h1 { margin: 8px 0 12px; font-size: 36px; font-weight: 800; }
 .contact-intro .contact-sub { margin: 0; font-size: 17px; color: #666; }
 
-.contact-ways { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 40px; }
+.contact-ways { display: grid; grid-template-columns: minmax(0, 400px); justify-content: center; gap: 16px; margin-top: 40px; }
 .contact-ways a {
   display: flex;
   align-items: center;
@@ -5449,7 +5449,7 @@ body.is-open .close-btn {
 }
 @media (max-width: 560px) {
   .contact-intro h1 { font-size: 29px; }
-  .contact-ways { grid-template-columns: 1fr; gap: 12px; margin-top: 30px; }
+  .contact-ways { grid-template-columns: 1fr; margin-top: 30px; }
   .contact-ways a { padding: 18px 20px; }
   .contact-ways b { font-size: 18px; }
 }
