@@ -5481,3 +5481,79 @@ h1.htimeline-title { margin-top: .83em; }
   .nf .nf-num { font-size: 76px; }
   .nf h1 { font-size: 25px; }
 }
+
+/* ===== 회사소개 (about.html) ===== */
+.about-page { font-family:Pretendard; color:#1d2025; word-break:keep-all; background:#fff; }
+.about-page * { box-sizing:border-box; }
+.about-page :is(h1,h2,h3,p,ul,dl,dd) { margin:0; padding:0; list-style:none; }
+.about-page .about-wrap { max-width:1140px; margin:auto; padding:0 24px; }
+.about-page .about-label { color:#FC4E00; font-size:14px; font-weight:700; letter-spacing:.14em; }
+.about-page h2 { font-size:34px; font-weight:800; line-height:1.35; margin-top:8px; }
+.about-page .about-top { padding:92px 0 0; text-align:center; }
+.about-page h1 { font-size:44px; font-weight:800; line-height:1.35; margin-top:10px; }
+.about-page .about-top .about-lead { max-width:760px; margin:22px auto 0; font-size:18px; line-height:1.8; color:#555; }
+.about-page .about-photo { position:relative; margin-top:52px; }
+.about-page .about-photo img { display:block; width:100%; height:430px; object-fit:cover; border-radius:22px; }
+.about-page .about-numbers { position:relative; display:grid; grid-template-columns:repeat(4,1fr); width:calc(100% - 96px); margin:-62px auto 0; background:#fff; border-radius:18px; box-shadow:0 18px 50px #1d202522; padding:30px 0; }
+.about-page .about-numbers li { text-align:center; padding:0 14px; }
+.about-page .about-numbers li+li { border-left:1px solid #e6e8ec; }
+.about-page .about-numbers b { display:block; font-size:34px; font-weight:800; line-height:1.15; }
+.about-page .about-numbers small { font-size:18px; margin-left:2px; }
+.about-page .about-numbers span { display:block; margin-top:6px; font-size:15px; color:#6b717a; }
+.about-page .about-services { padding:100px 0; }
+.about-page .about-tiles { display:grid; grid-template-columns:7fr 5fr; gap:18px; margin-top:36px; }
+.about-page .about-tiles a { position:relative; display:block; height:320px; border-radius:18px; overflow:hidden; color:#fff; text-decoration:none; }
+.about-page .about-tiles a:nth-child(1) { order:1; }
+.about-page .about-tiles a:nth-child(2) { order:2; }
+.about-page .about-tiles a:nth-child(3) { order:4; }
+.about-page .about-tiles a:nth-child(4) { order:3; }
+.about-page .about-tiles img { width:100%; height:100%; object-fit:cover; display:block; transition:transform .6s; }
+.about-page .about-tiles a:hover img { transform:scale(1.05); }
+.about-page .about-tiles a::after { content:""; position:absolute; inset:0; background:linear-gradient(transparent 25%,#0d1014e0); }
+.about-page .about-tiles div { position:absolute; z-index:1; inset:auto 0 0; padding:26px 28px; }
+.about-page .about-tiles h3 { font-size:24px; font-weight:800; }
+.about-page .about-tiles p { margin-top:6px; font-size:16px; line-height:1.55; color:#fffd; }
+.about-page .about-gray { background:#f6f7f9; padding:92px 0; }
+.about-page .about-ways { display:grid; grid-template-columns:repeat(3,1fr); gap:44px; margin-top:36px; }
+.about-page .about-ways li { border-top:2px solid #1d2025; padding-top:22px; }
+.about-page .about-ways h3 { font-size:21px; font-weight:800; }
+.about-page .about-ways p { margin-top:10px; font-size:16.5px; line-height:1.7; color:#555; }
+.about-page .about-fields { padding:92px 0; text-align:center; }
+.about-page .about-chips { display:flex; flex-wrap:wrap; justify-content:center; gap:12px; margin-top:32px!important; }
+.about-page .about-chips li { padding:14px 26px; border:1px solid #d9dde2; border-radius:99px; font-size:17px; font-weight:700; }
+.about-page .about-fields a { display:inline-block; margin-top:30px; color:#FC4E00; font-weight:700; text-decoration:none; }
+.about-page .about-contact { background:#f6f7f9; padding:72px 0; }
+.about-page .about-contact .about-wrap { display:flex; justify-content:space-between; align-items:center; gap:40px; }
+.about-page .about-contact h2 { font-size:28px; }
+.about-page .about-contact p.about-address { margin-top:12px; font-size:17px; line-height:1.7; color:#555; }
+.about-page .about-contact p.about-address a { color:inherit; font-weight:700; text-decoration:none; }
+.about-page .about-buttons { display:flex; flex-wrap:wrap; gap:10px; }
+.about-page .about-buttons a { padding:14px 26px; border-radius:99px; border:1px solid #cfd4da; background:#fff; color:#1d2025; font-weight:700; font-size:16px; text-decoration:none; white-space:nowrap; }
+.about-page .about-buttons a.main { background:#FC4E00; border-color:#FC4E00; color:#fff; }
+@media (max-width: 900px) {
+  .about-page .about-numbers { width:calc(100% - 40px); grid-template-columns:1fr 1fr; row-gap:24px; }
+  .about-page .about-numbers li:nth-child(3) { border-left:0; }
+  .about-page .about-contact .about-wrap { display:block; }
+  .about-page .about-buttons { margin-top:26px; }
+  .about-page h1 { font-size:36px; }
+}
+@media (max-width: 768px) {
+  .about-page .about-wrap { padding:0 20px; }
+  .about-page .about-top { padding-top:60px; }
+  .about-page h1 { font-size:28px; }
+  .about-page h2 { font-size:26px; }
+  .about-page .about-top .about-lead { font-size:16.5px; }
+  .about-page .about-top br.about-br { display:none; }
+  .about-page .about-photo { margin-top:36px; }
+  .about-page .about-photo img { height:250px; border-radius:16px; }
+  .about-page .about-numbers { margin-top:-40px; padding:24px 0; }
+  .about-page .about-numbers b { font-size:28px; }
+  .about-page .about-services,.about-page .about-gray,.about-page .about-fields { padding:64px 0; }
+  .about-page .about-tiles { grid-template-columns:1fr; gap:14px; }
+  .about-page .about-tiles a { height:230px; order:0!important; }
+  .about-page .about-tiles h3 { font-size:21px; }
+  .about-page .about-ways { grid-template-columns:1fr; gap:30px; }
+  .about-page .about-chips { gap:9px; }
+  .about-page .about-chips li { padding:11px 19px; font-size:16px; }
+  .about-page .about-contact { padding:56px 0; }
+}
