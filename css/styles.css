@@ -5236,47 +5236,26 @@ body.is-open .close-btn {
 }
 
 /* ===== 제작 사례 (panel.html) ===== */
-.case-head { text-align: center; margin-bottom: 54px; }
-.case-head p { margin: 0; font-size: 17px; color: #666; }
-.case-head .case-label { color: #FC4E00; font-size: 14px; font-weight: 700; letter-spacing: .14em; }
-.case-head h2 { margin: 8px 0 12px; font-size: 36px; font-weight: 800; color: #1d2025; }
+.case-head { max-width: 1140px; margin: 0 auto 40px; text-align: left; }
+.case-head h2 { margin: 0 0 12px; font-size: 38px; font-weight: 800; letter-spacing: -.02em; color: #1d2025; }
+.case-head p { margin: 0; font-size: 17px; color: #6b7280; }
 
 .case-row {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 76px;
+  grid-template-columns: 1fr 520px;
+  gap: 80px;
   align-items: center;
   max-width: 1140px;
-  margin: 0 auto 96px;
+  margin: 0 auto 80px;
   text-align: left;
   color: #1d2025;
 }
-.case-row:nth-of-type(even) .case-photos { order: 2; }
 
-.case-photos { position: relative; padding: 0 34px 34px 0; }
-.case-photos::before {
-  content: "";
-  position: absolute;
-  inset: 34px 0 0 34px;
-  border-radius: 18px;
-  background: #f1f3f5;
-}
-.case-photos button { display: block; padding: 0; border: 0; background: none; cursor: zoom-in; }
+.case-photos { order: 2; }
+.case-photos button { display: block; width: 100%; padding: 0; border: 0; border-radius: 20px; background: none; overflow: hidden; cursor: zoom-in; }
 .case-photos button:focus-visible { outline: 3px solid #FC4E00; outline-offset: 3px; }
-.case-photos img { display: block; width: 100%; object-fit: cover; filter: contrast(1.07) brightness(1.04) saturate(1.06); }
-.case-photos .case-main { position: relative; width: 100%; border-radius: 18px; box-shadow: 0 20px 50px rgba(0, 0, 0, .2); }
-.case-main img { height: auto; aspect-ratio: 6 / 7; border-radius: 18px; }
-.case-photos .case-detail {
-  position: absolute;
-  right: -22px;
-  bottom: -22px;
-  width: 46%;
-  border: 5px solid #fff;
-  border-radius: 14px;
-  overflow: hidden;
-  box-shadow: 0 14px 34px rgba(0, 0, 0, .27);
-}
-.case-detail img { height: auto; aspect-ratio: 4 / 3; }
+.case-photos img { display: block; width: 100%; height: auto; aspect-ratio: 6 / 7; object-fit: cover; transition: transform .4s ease; }
+.case-photos button:hover img { transform: scale(1.03); }
 
 .case-num { font-size: 60px; font-weight: 800; line-height: 1; color: #ffd9c7; }
 .case-info h3 { margin: 10px 0 14px; font-size: 30px; font-weight: 800; word-break: keep-all; }
@@ -5292,14 +5271,12 @@ body.is-open .close-btn {
 .case-zoom button { position: fixed; top: 18px; right: 24px; padding: 6px; border: 0; background: none; color: #fff; font-size: 30px; line-height: 1; cursor: pointer; }
 
 @media (max-width: 1024px) {
-  .case-row { gap: 48px; }
-  .case-photos .case-detail { right: -8px; }
+  .case-row { grid-template-columns: 1fr 1fr; gap: 40px; }
 }
 @media (max-width: 768px) {
-  .case-row { grid-template-columns: 1fr; gap: 44px; margin-bottom: 70px; }
-  .case-row:nth-of-type(even) .case-photos { order: 0; }
-  .case-photos .case-detail { right: -4px; }
-  .case-head h2 { font-size: 30px; }
+  .case-head h2 { font-size: 29px; }
+  .case-row { grid-template-columns: 1fr; gap: 26px; margin-bottom: 64px; }
+  .case-photos { order: 0; }
   .case-info h3 { font-size: 24px; }
 }
 
