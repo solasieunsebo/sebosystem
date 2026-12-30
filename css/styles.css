@@ -5601,3 +5601,11 @@ h1.htimeline-title { margin-top: .83em; }
 .brand-logos img {
   filter: none;
 }
+
+/* 문의 완료 페이지의 확인 표시 */
+.nf-check {
+  display: block;
+  width: 84px;
+  height: 84px;
+  margin: 0 auto 28px;
+}
