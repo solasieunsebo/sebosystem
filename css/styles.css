@@ -5609,3 +5609,14 @@ h1.htimeline-title { margin-top: .83em; }
   height: 84px;
   margin: 0 auto 28px;
 }
+
+/* 전장설계: 제목이 두 줄이 되어도 아이콘 높이를 맞춘다 */
+@media (min-width: 601px) {
+  .design-why-trust {
+    align-items: flex-start;
+  }
+
+  .design-why-trust-divider {
+    align-self: center;
+  }
+}
