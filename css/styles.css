@@ -72,25 +72,27 @@ img {
   --background-gradient: linear-gradient(to bottom, #fff5f0, #ffffff);
 }
 
-@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css");
-
+/* 자주 쓰는 한글만 담은 가벼운 공식 글꼴 파일. 받는 동안에도 글씨가 먼저 보인다 */
 @font-face {
   font-family: "Pretendard";
-  src: url("../fonts/Pretendard-Regular.woff2") format("woff2");
+  src: url("../fonts/Pretendard-Regular.subset.woff2") format("woff2");
+  font-display: swap;
   font-weight: 400;
   font-style: normal;
 }
 
 @font-face {
   font-family: "Pretendard";
-  src: url("../fonts/Pretendard-Bold.woff2") format("woff2");
+  src: url("../fonts/Pretendard-Bold.subset.woff2") format("woff2");
+  font-display: swap;
   font-weight: 700;
   font-style: normal;
 }
 
 @font-face {
   font-family: "Pretendard";
-  src: url("../fonts/Pretendard-ExtraBold.woff2") format("woff2");
+  src: url("../fonts/Pretendard-ExtraBold.subset.woff2") format("woff2");
+  font-display: swap;
   font-weight: 800;
   font-style: normal;
 }
@@ -3915,7 +3917,7 @@ html {
 /* 인풋, 텍스트에어리어 스타일 */
 .form-group input,
 .form-group textarea {
-  font-family: "Pritendard";
+  font-family: 'Pretendard';
   font-weight: 400;
   font-size: 40px;
   width: 100%;
@@ -3993,7 +3995,7 @@ html {
 
 /* Hero - 견적문의 */
 .contact-hero {
-  font-family: 'Pritendard';
+  font-family: 'Pretendard';
   font-weight: 700;
   font-size: 28px;
   position: relative;
@@ -5721,4 +5723,23 @@ h1.htimeline-title { margin-top: .83em; }
     padding-left: 18px;
     font-size: 15px;
   }
+}
+
+/* 메인 최근 실적: 제작 사례 · 연혁 링크 */
+.home-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 6px 24px;
+}
+
+#cases {
+  scroll-margin-top: 90px;
+}
+
+/* 문의 유형 칸을 다른 입력 칸과 같은 높이로 */
+.form-group select {
+  height: 59px;
+  padding-top: 0;
+  padding-bottom: 0;
 }
