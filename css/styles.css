@@ -5557,3 +5557,34 @@ h1.htimeline-title { margin-top: .83em; }
   .about-page .about-chips li { padding:11px 19px; font-size:16px; }
   .about-page .about-contact { padding:56px 0; }
 }
+
+/* 컨설팅 · 전장설계: 사진과 진행 과정이 화면 끝에 붙지 않도록 좌우 여백 */
+.service-row,
+.timeline-horizontal {
+  padding-left: 40px;
+  padding-right: 40px;
+}
+
+@media (max-width: 1180px) {
+  .service-row,
+  .timeline-horizontal {
+    gap: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .service-row,
+  .timeline-horizontal {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .timeline-horizontal {
+    gap: 14px;
+  }
+
+  /* 글이 사진과 같은 줄에서 시작하도록 */
+  .service-row .service-text {
+    padding: 0 !important;
+  }
+}
