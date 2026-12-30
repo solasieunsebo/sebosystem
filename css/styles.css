@@ -5743,3 +5743,40 @@ h1.htimeline-title { margin-top: .83em; }
   padding-top: 0;
   padding-bottom: 0;
 }
+
+/* 판넬 제작 프로세스: 동그라미를 한 줄로 맞춘다 */
+@media (min-width: 769px) {
+  .panel-timeline {
+    align-items: flex-start;
+  }
+
+  .panel-timeline .timeline-line {
+    margin-top: 28px;
+  }
+}
+
+/* PLC 차별점 카드: 글을 왼쪽으로 */
+.pfc-body {
+  text-align: left;
+}
+
+@media (max-width: 768px) {
+  /* PLC 작업 방식: 왼쪽 빈자리를 줄여 글을 넓게 */
+  .workflow-timeline {
+    padding-left: 14px;
+  }
+
+  .step-item {
+    gap: 14px;
+    padding: 20px 16px;
+  }
+
+  /* 소개 글이 한두 단어만 다음 줄로 떨어지지 않게 */
+  .design-s.balance {
+    text-wrap: balance;
+  }
+
+  .design-s.balance br {
+    display: none;
+  }
+}
