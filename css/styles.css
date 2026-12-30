@@ -5757,3 +5757,82 @@ h1.htimeline-title { margin-top: .83em; }
     display: none;
   }
 }
+
+/* 문의 버튼: 메인 · 회사소개와 같은 단색 */
+.btn.ghost.strong,
+.btn.plc-cta,
+.quote-form button {
+  background: #FC4E00;
+  box-shadow: none;
+  transition: background-color .2s ease;
+}
+
+.btn.ghost.strong,
+.btn.plc-cta {
+  padding: 14px 30px;
+  font-size: 16px;
+}
+
+.btn.ghost.strong:hover,
+.btn.plc-cta:hover,
+.quote-form button:hover {
+  background: #d94300;
+  box-shadow: none;
+  transform: none;
+}
+
+.btn.ghost.strong::after,
+.btn.plc-cta::after,
+.quote-form button:after {
+  display: none;
+}
+
+/* 판넬 · 전장설계 아래쪽 문구: 굵고 반듯하게 */
+.clean-cta .cta-quote,
+.panel-cases-cta .cta-quote {
+  font-size: clamp(22px, 2.4vw, 32px);
+  font-weight: 800;
+  font-style: normal;
+  line-height: 1.45;
+  letter-spacing: -.02em;
+  color: #1d2025;
+  word-break: keep-all;
+  text-wrap: balance;
+}
+
+.clean-cta .cta-quote span,
+.panel-cases-cta .cta-quote span {
+  font: inherit;
+  letter-spacing: inherit;
+  color: #FC4E00;
+}
+
+.clean-cta .cta-sub {
+  font-family: 'Pretendard';
+  font-weight: 400;
+  color: #666;
+}
+
+/* 회사연혁: 제목 아래와 문의 버튼 위 간격 */
+h1.htimeline-title {
+  margin-bottom: 48px;
+}
+
+.history-cta {
+  margin-top: 72px;
+}
+
+@media (max-width: 768px) {
+  h1.htimeline-title {
+    margin-bottom: 32px;
+  }
+
+  .history-cta {
+    margin-top: 48px;
+  }
+}
+
+/* 메인 큰 사진 아래 아이콘: 주황 배경에 묻히지 않게 흰색 */
+.hero-bar-icon {
+  color: #fff;
+}
