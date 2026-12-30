@@ -5650,3 +5650,75 @@ h1.htimeline-title { margin-top: .83em; }
   .privacy h1 { font-size: 27px; }
   .privacy-table th { width: 92px; padding: 12px 10px; }
 }
+
+/* 메인 맨 위: 사진은 그대로 두고 글씨 뒤만 어둡게 */
+.hero::before {
+  background:
+    radial-gradient(ellipse 48% 46% at 50% 45%, rgba(45, 14, 0, .78) 0%, rgba(45, 14, 0, .55) 55%, transparent 100%),
+    linear-gradient(to right, rgba(40, 40, 40, .3) 0%, transparent 5%, transparent 95%, rgba(40, 40, 40, .3) 100%);
+}
+
+.hero-inner {
+  text-shadow: 0 1px 8px rgba(30, 8, 0, .6);
+}
+
+/* 회사연혁: 글씨 크기와 맨 아래 문의 버튼 */
+.htimeline-card p {
+  font-size: 16px;
+}
+
+.history-cta {
+  margin-top: 20px;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.history-cta p {
+  margin: 0 0 18px;
+  font-family: 'Pretendard';
+  font-size: 22px;
+  font-weight: 700;
+  color: #1d2025;
+}
+
+/* 판넬: 제목 아래 간격 */
+.service-intro + .panel-visual-section {
+  padding-top: 0;
+}
+
+.design-why-label {
+  font-size: 15px;
+}
+
+@media (max-width: 1180px) {
+  .htimeline {
+    box-sizing: border-box;
+    width: auto;
+    margin: 0 20px;
+    padding-left: 14px;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1180px) {
+  .htimeline {
+    max-width: 850px;
+    margin: 0 auto;
+    width: calc(100% - 80px);
+    padding-left: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero::before {
+    background: radial-gradient(ellipse 95% 42% at 50% 46%, rgba(45, 14, 0, .78) 0%, rgba(45, 14, 0, .55) 55%, transparent 100%);
+  }
+
+  .htimeline-item {
+    padding-left: 8px;
+  }
+
+  .htimeline-card p {
+    padding-left: 18px;
+    font-size: 15px;
+  }
+}
