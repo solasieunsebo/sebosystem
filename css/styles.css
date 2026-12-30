@@ -5836,3 +5836,12 @@ h1.htimeline-title {
 .hero-bar-icon {
   color: #fff;
 }
+
+/* PLC 페이지 아래쪽: 메인과 같은 브랜드 · 문의 띠 */
+.plc-page .home-slim:not(.home-cta) {
+  background: #fff;
+}
+
+.plc-page .footer {
+  margin-top: 0;
+}
